@@ -1,12 +1,12 @@
 // Form submission handler
-document.getElementById("caseForm").addEventListener("submit", function(e) {
+document.getElementById("caseForm").addEventListener("submit", function (e) {
   e.preventDefault();
 
   const submitBtn = this.querySelector("button");
   submitBtn.disabled = true;
   submitBtn.textContent = "Submitting...";
 
-  // Simulate form processing
+  // for processing
   setTimeout(() => {
     // Show inline confirmation
     const msg = document.createElement("p");
@@ -20,7 +20,6 @@ document.getElementById("caseForm").addEventListener("submit", function(e) {
     submitBtn.disabled = false;
     submitBtn.textContent = "SUBMIT";
 
-    // Remove message after 3 seconds
     setTimeout(() => msg.remove(), 3000);
   }, 1000);
 });
